@@ -14,3 +14,11 @@ if (isPrime && n > 1) {
 } else {
     console.log("Not Prime");
 }
+
+
+
+if (isPrime && n > 1) {
+    console.log("Prime");
+} else {
+    console.log("Not Prime");
+}
